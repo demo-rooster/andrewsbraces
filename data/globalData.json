@@ -1,77 +1,56 @@
 {
   "enable_development_mode": false,
-  "company_name": "Tyska Alexander Orthodontics",
-  "domain": "taortho.com",
-  "email": "info@mandtortho.com",
+  "company_name": "Personalized Orthodontics (Andrews Braces)",
+  "domain": "www.porthoreno.com",
+  "email": "info@www.porthoreno.com",
   "phone": {
-    "number": "(716) 759-8323",
-    "href": "tel:+17167598323",
-    "aria": "7 1 6, 7 5 9, 8 3 2 3"
+    "number": "(775) 674-1444",
+    "href": "tel:+17756741444",
+    "aria": "7 7 5, 6 7 4, 1 4 4 4"
   },
   "location": [
     {
-      "title": "Clarence Office",
+      "title": "Sparks",
       "address": {
-        "street": "9650 Main Street",
-        "suite": "",
-        "city_state": "Clarence, NY 14031",
+        "street": "2125 Green Vista Drive",
+        "suite": "Suite 104",
+        "city_state": "Sparks, NV 89431",
         "coordinates": {
-          "longitude": "-78.6314355",
-          "latitude": "42.9736638"
+          "longitude": "",
+          "latitude": ""
         }
       },
       "phone": {
-        "number": "(716) 759-8323",
-        "href": "tel:+17167598323"
+        "number": "(775) 674-1444",
+        "href": "tel:+17756741444"
       },
-      "email": "info@mandtortho.com",
-      "hours": [
-        {
-          "day": "Monday",
-          "time": "8:30 am \t6:30 pm"
-        },
-        {
-          "day": "Tuesday",
-          "time": "8:30 am \t6:30 pm"
-        },
-        {
-          "day": "Wednesday",
-          "time": "8:00 am \t11:30 am"
-        },
-        {
-          "day": "Thursday",
-          "time": "8:00 am \t6:00 pm"
-        },
-        {
-          "day": "Friday",
-          "time": "8:00 am \t11:30 am"
-        }
-      ],
+      "email": "info@www.porthoreno.com",
+      "hours": [],
       "directions_link": {
-        "href": "https://www.google.com/maps/search/?api=1&query=9650+Main+St+Clarence+NY+14031",
+        "href": "https://www.google.com/maps/search/?api=1&query=2125+Green+Vista+Drive+Suite+104+Sparks+NV+89431",
         "label": "Get Directions"
       },
       "special_note": ""
     },
     {
-      "title": "Tonawanda Office",
+      "title": "Winnemucca",
       "address": {
-        "street": "1077 Delaware Rd",
-        "suite": "",
-        "city_state": "Tonawanda, NY 14223",
+        "street": "3300 Traders Way",
+        "suite": "#B",
+        "city_state": "Winnemucca, NV 89445",
         "coordinates": {
-          "longitude": "-78.8730228",
-          "latitude": "42.9901241"
+          "longitude": "",
+          "latitude": ""
         }
       },
       "phone": {
-        "number": "(716) 875-0405",
-        "href": "tel:+17168750405"
+        "number": "(775) 674-1444",
+        "href": "tel:+17756741444"
       },
-      "email": "info@mandtortho.com",
+      "email": "info@www.porthoreno.com",
       "hours": [],
       "directions_link": {
-        "href": "https://www.google.com/maps/search/?api=1&query=1077+Delaware+Rd+Tonawanda+NY+14223",
+        "href": "https://www.google.com/maps/search/?api=1&query=3300+Traders+Way+%23B+Winnemucca+NV+89445",
         "label": "Get Directions"
       },
       "special_note": ""
@@ -94,28 +73,28 @@
     "content_alignment": "right",
     "links": [
       {
-        "icon": "tooth-two-v1",
-        "text": "9650 Main Street, Clarence, NY 14031",
-        "href": "https://www.google.com/maps/search/?api=1&query=9650+Main+St+Clarence+NY+14031",
-        "label": "View 9650 Main Street, Clarence, NY 14031 on google maps",
+        "icon": "tooth-two-v2",
+        "text": "2125 Green Vista Drive Suite 104, Sparks, NV 89431",
+        "href": "https://www.google.com/maps/search/?api=1&query=2125+Green+Vista+Drive+Suite+104+Sparks+NV+89431",
+        "label": "View 2125 Green Vista Drive Suite 104, Sparks, NV 89431 on google maps",
         "new_window": true
       },
       {
         "icon": "phone",
-        "text": "(716) 759-8323",
-        "href": "tel:+17167598323",
-        "label": "Call 7 1 6. 7 5 9. 8 3 2 3.",
+        "text": "(775) 674-1444",
+        "href": "tel:+17756741444",
+        "label": "Call 7 7 5. 6 7 4. 1 4 4 4.",
         "new_window": false
       }
     ],
     "announcement": {
       "icon": "tooth-two-v2",
-      "label": "",
-      "text": "",
-      "mobile_text": "",
+      "label": "Community-driven orthodontics",
+      "text": "Personalized Orthodontics offers free consultations, flexible financing, and advanced treatment options for Reno, Sparks, and Winnemucca families.",
+      "mobile_text": "Free consults & flexible financing",
       "modal": {
-        "title": "",
-        "text": ""
+        "title": "Welcome to Personalized Orthodontics",
+        "text": "Board-certified doctors, family-friendly care, Damon braces and Spark aligners, and remote monitoring via DentalMonitoring. Schedule your free consultation today."
       }
     }
   },
@@ -129,8 +108,8 @@
           "label": "Schedule Consultation",
           "aria_label": "Schedule a consultation",
           "href": "",
-          "path": "/contact",
-          "hash": "#form",
+          "path": "/new-patient-appointments/",
+          "hash": "",
           "external": false,
           "include_icon": true,
           "icon": "tooth-two-v2",
@@ -150,7 +129,23 @@
   "footer": {
     "social_media": [
       {
-        "href": "https://www.youtube.com/channel/UC1pgQhnbNQ7Mf0xFm_2KF-g",
+        "href": "https://www.facebook.com/porthoreno/",
+        "icon": "facebook"
+      },
+      {
+        "href": "https://www.instagram.com/porthoreno/",
+        "icon": "instagram"
+      },
+      {
+        "href": "https://www.tiktok.com/@porthoreno",
+        "icon": "tiktok"
+      },
+      {
+        "href": "https://www.linkedin.com/company/andrewsbraces/",
+        "icon": "linkedin"
+      },
+      {
+        "href": "https://www.youtube.com/@PersonalizedOrthodonticsReno",
         "icon": "youtube"
       }
     ],
@@ -158,12 +153,12 @@
   },
   "enable_popup": false,
   "popup": {
-    "title": "",
-    "text": "",
+    "title": "Schedule Your Free Consultation",
+    "text": "Board-certified orthodontists, modern technology, and personalized care for the whole family. Click to schedule your free consultation or call (775) 674-1444.",
     "image": {
-      "src": "",
+      "src": "https://www.porthoreno.com/wp-content/uploads/2025/01/andrewsbraces-2025-logo.svg",
       "webp": "",
-      "alt": "",
+      "alt": "Personalized Orthodontics logo",
       "aria_hidden": false,
       "bgColor": "",
       "imageBackground": false,
@@ -171,7 +166,9 @@
       "objectPosition": "",
       "forceAlt": "",
       "loading_mask": "",
-      "image_selection_hints": null
+      "image_selection_hints": {
+        "context_category": "New Patients Hero"
+      }
     }
   }
 }
